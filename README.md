@@ -1,16 +1,36 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**MMEGAAAA/MMEGAAAA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm MMEGA 👋
 
-Here are some ideas to get you started:
+**I build websites, AI tools & games.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Websites · 🤖 AI tools · 🎮 Games
+
+</div>
+
+---
+
+## 🎮 Featured project — [Rail Dash](https://github.com/MMEGAAAA/rail-dash)
+
+A 3D endless runner you play **with your body**. The webcam tracks you with AI:
+lean to switch lanes, jump to jump, crouch to duck.
+
+- Real-time AI body tracking in the browser (MediaPipe)
+- 3D graphics, lighting and animated characters (three.js)
+- Moving trains, ramps, 12 unlockable characters and a chasing dog 🐕
+
+**[⬇️ Download Rail Dash for Mac](https://github.com/MMEGAAAA/rail-dash/releases/latest)** · [See the code](https://github.com/MMEGAAAA/rail-dash)
+
+---
+
+## 🛠️ What I work with
+
+`JavaScript` `HTML` `CSS` `Python` `three.js` `MediaPipe` `AI tools` `3D` `Web design`
+
+## 💼 What I can make for you
+
+- **Websites** — fast, modern sites and landing pages
+- **AI tools** — apps that use AI to see, understand or create
+- **Games** — browser and Mac games, including camera-controlled games
+
+📬 Want to work together? Open an issue on one of my repositories.
