@@ -19,7 +19,7 @@ lean to switch lanes, jump to jump, crouch to duck.
 - 3D graphics, lighting and animated characters (three.js)
 - Moving trains, ramps, 12 unlockable characters and a chasing dog 🐕
 
-**[⬇️ Download Rail Dash for Mac](https://github.com/MMEGAAAA/rail-dash/releases/latest)** · [See the code](https://github.com/MMEGAAAA/rail-dash)
+**[▶️ Play in your browser](https://rail-dash-mmega.netlify.app)** · **[⬇️ Download Rail Dash for Mac](https://github.com/MMEGAAAA/rail-dash/releases/latest)** · [See the code](https://github.com/MMEGAAAA/rail-dash)
 
 ---
 
